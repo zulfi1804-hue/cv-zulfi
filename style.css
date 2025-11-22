@@ -1,0 +1,96 @@
+/* Warna Aksen Pink */
+:root {
+    --color-primary: #f190c0; 
+    --color-secondary: #fce7f2; 
+}
+
+body{
+    font-family: Arial, Helvetica, Georgia;/*lebih dr 1 buat nyesuain font yg ada di browse*/
+    background-color: wheat;
+    line-height: 1.5;
+    font-size: 16px;
+    margin: 20px;
+}
+
+.cv-container{
+    background-color:whitesmoke;
+    width: 90%; /*lebarnya 90% dari lebar devicenya*/
+    max-width: 900px; /*mau di device apapun lebarnya segitu*/
+    padding: 20px;
+    margin: 30px auto;
+}
+
+h1{
+    color:black ;
+    
+}
+h2{
+    color: var(--color-primary);
+    margin-top: 10px;
+    text-transform: uppercase;
+    padding-bottom: 5px;
+    font-size: 18px;
+    border-bottom: 3px solid var(--color-primary);
+}
+
+.header-section{
+    margin-bottom:20px ;
+    padding-bottom: 10px;
+    border-bottom: 1px solid grey;
+}
+
+.header-content{
+    display: flex;
+    padding: 15px 0;
+    width: 100%;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.foto-profil img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid var(--color-primary);
+    object-fit: cover;
+}
+.slogan-cv{
+    text-align: justify;
+    width: auto;
+    margin-top: 10px;
+    font-style: italic;
+    padding: 10px;
+    font-size: 14px;
+    background-color: var(--color-secondary);
+    border-left: 3px solid var(--color-primary);
+}
+
+.main-content{
+    display: flex;
+
+}
+
+.kiri-pengalaman{
+    width: 70%;
+    margin-right: 10px;
+}
+
+.kanan-skill{
+    width: 30%;
+    background-color: var(--color-secondary);
+    padding-left: 10px;
+}
+
+.exp-item{
+    border-left: 3px solid var(--color-primary);
+    padding-left: 10px;
+}
+
+.video-section{
+    margin-top: 30px;
+}
+
+footer{
+    text-align: center;
+    background-color: var(--color-primary);
+}
